@@ -27,6 +27,8 @@ Apply **complexity-recognition** checks against the target.
 
 This phase determines whether the target has measurable complexity problems. If it does, subsequent phases diagnose where.
 
+If the user has [Archify](https://github.com/tt-a1i/archify) Code Analysis output for the target, or asks for it, use it to rank where to read first: see [references/archify-evidence.md](references/archify-evidence.md) for which of its rules to trust and which are artifacts. Its findings are leads, never flags.
+
 ### Phase 2: Structural Review
 
 Apply these lenses to the target's module-level architecture:
